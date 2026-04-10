@@ -6,9 +6,8 @@ public class GameSimulation : MonoBehaviour
 
     public IRng Rng;
 
-    public Transform player; // 👈 добавь
-
-    public float speed = 5f; // 👈 добавь
+    public Transform player; 
+    public float speed = 5f;
 
     void Awake()
     {
